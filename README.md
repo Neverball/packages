@@ -1,8 +1,8 @@
-# Neverball package repository
+# Neverball addon repository
 
-[Neverball](https://neverball.org) is a 3D rolling-ball game that we all love. You can make custom levels for it.
+[Neverball](https://neverball.org) is a rolling-ball game that we all love. You can make custom levels for it.
 
-This repository serves as a source from which Neverball addon packages are built. Use the in-game addon manager to install them.
+This repository serves as a source from which Neverball addons are built. Use the in-game addon manager to install them.
 
 ## How to submit addons
 
@@ -10,9 +10,9 @@ Want your Neverball levels added into the game? Validate and submit your level s
 
 If you know of addons (levelsets, courses, ball skins, etc.) that are missing from here, please [drop a message](https://github.com/Neverball/packages/issues/new).
 
-## Removals
+## Requests for addon removals
 
-If you don't want to see your addon here or you think you have a legitimate reason to remove somebody else's addon from here, do get in touch.
+If you don't want to see your addon here or you think you have a legitimate reason to remove somebody else's addon from here, get in touch.
 
 ### Reshaun Anime Levels (2024-08-21)
 
