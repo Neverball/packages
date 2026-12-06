@@ -4,9 +4,11 @@
 
 This repository serves as a source from which Neverball addon packages are built. Use the in-game addon manager to install them.
 
-## Something missing?
+## How to submit addons
 
-If you know of any addons (levelsets, courses, ball skins, etc.) that are missing from here, please [drop a message](https://github.com/Neverball/packages/issues/new).
+Want your Neverball levels added into the game? Validate and submit your level sets via the [addon tool](https://neverball.org/addons).
+
+If you know of addons (levelsets, courses, ball skins, etc.) that are missing from here, please [drop a message](https://github.com/Neverball/packages/issues/new).
 
 ## Removals
 
